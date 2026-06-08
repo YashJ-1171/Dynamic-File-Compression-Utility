@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+compressed_files/
+decompressed_files/
+input_files/
+!input_files/.gitkeep
